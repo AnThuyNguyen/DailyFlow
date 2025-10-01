@@ -1,0 +1,15 @@
+2025-05-24#Dust and wipe down all the ceiling fans#true#open
+2025-05-08#gym#true#open
+2025-05-08#hi#false#open
+2025-05-08#Buy food#false#open
+2025-05-08#homework#true#open
+2025-05-07#Water all indoor plants#true#open
+2025-05-07#Vacuum and mop the floor#false#open
+2025-05-07#Vacuum carpets #false#open
+2025-05-06#Wash all bed linens#false#open
+2025-05-05#Clean the house#true#open
+2025-05-05#weeee#true#open
+2025-05-20#Empty and clean out the refrigerator#false#open
+2025-05-20#Take out all trash#false#open
+2025-05-19#Clean microwave#true#open
+2025-05-02#mop floor#false#open
